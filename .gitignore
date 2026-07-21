@@ -1,0 +1,28 @@
+# Dependencies
+node_modules/
+
+# Variables de entorno
+.env
+
+# Logs
+*.log
+logs/
+
+# Build
+dist/
+build/
+
+# Cobertura de pruebas
+coverage/
+
+# Archivos del sistema operativo
+.DS_Store
+Thumbs.db
+
+# Configuración personal de VS Code
+.vscode/settings.json
+
+# Herramientas IA (opcionales)
+.agents/
+.claude/
+.windsurf/
